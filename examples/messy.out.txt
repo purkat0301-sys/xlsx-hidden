@@ -1,0 +1,7 @@
+6 hidden item(s): 2 sheet(s), 2 row(s), 1 column(s), 1 name(s) (including 1 filter-hidden row(s))
+  sheet: hidden: HiddenBudget: workbook sheet state is hidden
+  sheet: veryHidden: Notes: workbook sheet state is veryHidden
+  name: hidden: SecretRange: Visible!$A$1:$A$2
+  column: hidden: Visible C: column C is hidden
+  row: filter-hidden: Visible 3: row 3 is hidden by a filter (A1:A4)
+  row: hidden: Visible 5: row 5 is hidden
