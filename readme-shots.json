@@ -1,0 +1,18 @@
+{
+  "shots": [
+    {
+      "output": "docs/messy.svg",
+      "command": ["xlsx-hidden", "examples/messy.xlsx"],
+      "expect_exit": 1,
+      "cols": 110,
+      "title": "xlsx-hidden examples/messy.xlsx"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": ["xlsx-hidden", "examples/clean.xlsx"],
+      "expect_exit": 0,
+      "cols": 90,
+      "title": "xlsx-hidden examples/clean.xlsx"
+    }
+  ]
+}
